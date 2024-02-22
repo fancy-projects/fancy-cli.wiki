@@ -1,6 +1,6 @@
 # FANCY Internal API
 
-`api.py` provides all functions that make FANCY work under the hood.
+`api.py` provides all functions that make FANCY work under the hood. You usually shouldn't need to use these, but they are here if you need them for some reason.
 
 ## `get_folder_icon()`
 Retrieves default icon based on OS
@@ -32,7 +32,7 @@ Shifts the hue of a folder icon image by a specified value or based on a color n
 
 ## `color_str_to_hue(color_str)`
 
-Converts a color name to its corresponding hue value. Supports the same names as `change_hue_to`.
+Helper function that is used in `change_hue_to`
 
 ## `overlay_icon(folder_path, icon, output_path, folder_color, size_percent)`
 
